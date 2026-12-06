@@ -1,0 +1,44 @@
+# ===== Keil MDK 编译产物 =====
+# 构建输出目录
+Objects/
+Listings/
+Output/
+**/MDK-ARM/Objects/
+**/MDK-ARM/Listings/
+**/MDK-ARM/Output/
+
+# 目标文件与可执行文件
+*.o
+*.obj
+*.axf
+*.bin
+*.hex
+*.map
+*.lnp
+*.crf
+*.d
+*.dep
+*.lst
+*.sct
+*.build_log.htm
+
+# Keil 用户/界面配置文件 (保留工程核心配置)
+*.uvguix.*
+*.uvoptx
+*.bak
+*.orig
+
+# 调试配置与RTE组件缓存
+DebugConfig/
+RTE/
+
+# 其他临时文件
+*.tmp
+*.log
+*.swp
+.DS_Store
+Thumbs.db
+
+# 忽略 vscode 插件产生的日志
+*.log
+MDK-ARM/.vscode/
